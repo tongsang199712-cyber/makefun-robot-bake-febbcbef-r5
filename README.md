@@ -12,8 +12,12 @@ balloon.
 ## How it works
 
 The picture ships in this repository at `assets/entry.png` (1024×1024 PNG).
-`main.py` copies it to `entry.png` inside the output directory named by
-`MAKEFUN_OUTPUT_DIR`, falling back to `/output` when the variable is unset.
+`main.py` warms it up with a bakery colour grade (saturation and contrast
+lift, warm tint, soft vignette, sharpening), frames it, adds a
+"FRESH FROM THE OVEN!" caption ribbon, and writes the result as `entry.png`
+inside the output directory named by `MAKEFUN_OUTPUT_DIR`, falling back to
+`/output` when the variable is unset. Without Pillow it ships the bundled
+picture untouched.
 
 Run it locally:
 
