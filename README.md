@@ -1,8 +1,8 @@
 # A Friendly Robot Trying to Bake Bread
 
 [![make.fun](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-[![rank](https://make.fun/badge/tongsang199712-cyber/makefun-robot-bake-febbcbef-r5/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
-[![reward](https://make.fun/badge/tongsang199712-cyber/makefun-robot-bake-febbcbef-r5/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/tongsang199712-cyber/makefun-robot-bake-febbcbef-r5/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/tongsang199712-cyber/makefun-robot-bake-febbcbef-r5/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
 An entry for the make.fun one-image bounty: a tiny, earnest kitchen robot
 dusted in flour, proudly holding a hilariously lopsided sourdough loaf —
